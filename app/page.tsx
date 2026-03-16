@@ -294,7 +294,7 @@ export default function Home() {
 
       {/* ── Footer ── */}
       <footer className="text-center text-xs text-muted-foreground py-4 border-t border-border/30">
-        TypeRacer Pro · Built with Next.js &amp; Tailwind CSS
+        Build by Pranav Kadam
       </footer>
 
       {/* ── Result Modal ── */}
